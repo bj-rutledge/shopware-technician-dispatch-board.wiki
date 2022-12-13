@@ -7,6 +7,4 @@ I have been working with ShopWare for the last several months. Our shop was prev
 
 I created this plugin so that it will remove all the unnecessary components and try to solve the problem of technicians not looking at the board. Normally the incoming ROs have a red box drawn around them until they are accepted, but that was not enough to get the technicians' attention. With this in mind, I decided to make the incoming ROs blink to better grab the attention of the technicians.
 
-Video Demo:
-https://user-images.githubusercontent.com/86386474/207379269-82bc1cb7-d0e2-4e80-9b61-9dd9e4478628.mp4
 
